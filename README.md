@@ -23,7 +23,7 @@
 ## 💡 About Me
 - 🧑‍💼 Online handle: `YH_AM_IN`
 - 🧑‍💻 Competitive Programmer — Specialist at <a href="https://codeforces.com/profile/YH_AM-IN" target="_blank">Codeforces</a>
-- 📱 Android apps with **Kotlin** and **Flutter**, with on-device AI
+- 📱 Cross-platform apps (Android, iOS, Windows, macOS) with **Kotlin** and **Flutter**, with on-device AI
 - 🌐 Web projects using **HTML, CSS, JavaScript and PHP**
 - 🗃️ Familiar with SQL, MySQL and exploring deeper **Database Management**
 - 💾 Interested in **Database Systems**, **Web Development**, and **LLM Models**
@@ -45,16 +45,31 @@
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Yeamin-Talukder/ShareBro">📸 ShareBro</a></h3>
-      Free offline Android app that <b>groups trip photos by face</b> (on-device AI) and sends each friend only their photos over Wi-Fi. LocalSend-compatible, no cloud, no account.<br/><br/>
-      <img src="https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white" alt="Dart"/>
+      Free offline app that <b>groups trip photos by face</b> (on-device AI) and sends each friend only their photos over Wi-Fi. Works across <b>Android, iOS, Windows and macOS</b> (LocalSend-compatible), no cloud, no account. <a href="https://yeamin-talukder.github.io/ShareBro/">Website</a><br/><br/>
+      <img src="https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white" alt="Flutter"/>
       <a href="https://github.com/Yeamin-Talukder/ShareBro/releases/latest"><img src="https://img.shields.io/github/v/release/Yeamin-Talukder/ShareBro?label=download&color=2EA44F" alt="Latest release"/></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Yeamin-Talukder/Excel-Tech">🛒 Excel Tech</a></h3>
-      The online shop and in-store system of Excel Tech: <b>storefront, admin panel and point of sale</b> in one codebase. <a href="https://exceltech.com.bd/">Live site</a><br/><br/>
+      <h3><a href="https://github.com/Yeamin-Talukder/PasteHive">📋 PasteHive</a></h3>
+      <b>Clipboard manager for Windows, macOS and Android</b> that keeps a searchable history and syncs your clipboard between your devices over the local network. <a href="https://yeamin-talukder.github.io/PasteHive/">Website</a><br/><br/>
+      <img src="https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white" alt="Flutter"/>
+      <a href="https://github.com/Yeamin-Talukder/PasteHive/releases/latest"><img src="https://img.shields.io/github/v/release/Yeamin-Talukder/PasteHive?label=download&color=111111" alt="Latest release"/></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Yeamin-Talukder/jolpai-typing">⌨️ Jolpai Typing</a></h3>
+      Free online <b>Bangla (Bijoy) and English typing practice</b>, with a step-by-step course to learn Bijoy touch typing. বাংলা টাইপিং শিখুন। <a href="https://yeamin-talukder.github.io/jolpai-typing/">Website</a><br/><br/>
       <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="TypeScript"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Yeamin-Talukder/Barishal-University-Bus-Tracking-App">🚌 BU Bus Tracker</a></h3>
+      <b>Live bus location</b>, the official bus schedule, stops and an offline map for University of Barishal students.<br/><br/>
+      <img src="https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white" alt="Flutter"/>
+      <img src="https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black" alt="Firebase"/>
+      <a href="https://github.com/Yeamin-Talukder/Barishal-University-Bus-Tracking-App/releases/latest"><img src="https://img.shields.io/github/v/release/Yeamin-Talukder/Barishal-University-Bus-Tracking-App?label=download&color=1F6FEB" alt="Latest release"/></a>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Yeamin-Talukder/Yeamin-Chess-Bot">♟️ Yeamin Chess Bot</a></h3>
@@ -64,16 +79,14 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <h3><a href="https://github.com/Yeamin-Talukder/Excel-Tech">🛒 Excel Tech</a></h3>
+      The online shop and in-store system of Excel Tech: <b>storefront, admin panel and point of sale</b> in one codebase. <a href="https://exceltech.com.bd/">Live site</a><br/><br/>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="TypeScript"/>
+    </td>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/Yeamin-Talukder/Current-Detection">⚡ Current Detection</a></h3>
       An Android app to <b>monitor the home current timeline</b>, using Wi-Fi as the current-sensing sensor.<br/><br/>
       <img src="https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white" alt="Java"/>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Yeamin-Talukder/Barishal-University-Bus-Tracking-App">🚌 BU Bus Tracker</a></h3>
-      <b>Live bus location</b>, the official bus schedule, stops and an offline map for University of Barishal students.<br/><br/>
-      <img src="https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white" alt="Flutter"/>
-      <img src="https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black" alt="Firebase"/>
-      <a href="https://github.com/Yeamin-Talukder/Barishal-University-Bus-Tracking-App/releases/latest"><img src="https://img.shields.io/github/v/release/Yeamin-Talukder/Barishal-University-Bus-Tracking-App?label=download&color=1F6FEB" alt="Latest release"/></a>
     </td>
   </tr>
 </table>
